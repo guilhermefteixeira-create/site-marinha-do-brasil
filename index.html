@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal da Marinha Brasileira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="marca">
+            <img class="marca-simbolo" src="imagens/Logo da marinha.png" alt="Logo da Marinha do Brasil">
+            <span>PORTAL DA MARINHA BRASILEIRA</span>
+        </h2>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#navios">Embarcações</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+    </header>
+
+    <!-- BANNER E SLIDESHOW PEQUENO -->
+    <section class="inicio" id="inicio">
+        <div class="banner-principal">
+            <img src="imagens/Banner.jpg" alt="Operações da Marinha do Brasil">
+            <div class="banner-overlay"></div>
+            <div class="banner-apresentacao">
+                <span class="banner-selo">MARINHA DO BRASIL</span>
+                <h1>Protegendo o nosso mar</h1>
+                <p>Presença, soberania e compromisso com o Brasil nos rios, no litoral e no oceano.</p>
+                <a href="#navios" class="banner-botao">Conhecer a frota <span>→</span></a>
+            </div>
+            <div class="banner-dados" aria-label="Atuação da Marinha">
+                <div>
+                    <strong>Defesa</strong>
+                    <span>Patrulhamento marítimo</span>
+                </div>
+                <div>
+                    <strong>Presença</strong>
+                    <span>Proteção das águas brasileiras</span>
+                </div>
+                <div>
+                    <strong>Missões</strong>
+                    <span>Pesquisa, apoio e salvamento</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="slideshow">
+            <div class="slide ativo">
+                <img src="imagens/slide show 1.jpg" alt="Marinha do Brasil">
+            </div>
+
+            <div class="slide">
+                <img src="imagens/slideshow 2.jpeg" alt="Proteção dos mares">
+            </div>
+
+            <div class="slide">
+                <img src="imagens/slide show 3.avif" alt="Tecnologia naval">
+            </div>
+
+            <div class="slide">
+                <img src="imagens/slide show 4.jpg" alt="Operações da Marinha do Brasil">
+            </div>
+
+            <div class="slide">
+                <img src="imagens/slide show 5.jpg" alt="Meios navais da Marinha do Brasil">
+            </div>
+
+            <button class="anterior" type="button" onclick="mudarSlide(-1)" aria-label="Imagem anterior">❮</button>
+            <button class="proximo" type="button" onclick="mudarSlide(1)" aria-label="Próxima imagem">❯</button>
+
+            <div class="indicadores">
+                <span onclick="irParaSlide(0)"></span>
+                <span onclick="irParaSlide(1)"></span>
+                <span onclick="irParaSlide(2)"></span>
+                <span onclick="irParaSlide(3)"></span>
+                <span onclick="irParaSlide(4)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- APRESENTAÇÃO -->
+    <section class="apresentacao">
+        <span class="apresentacao-selo">ATUAÇÃO NAVAL</span>
+        <h2>O poder naval brasileiro</h2>
+        <p>
+            A Marinha do Brasil atua na proteção dos interesses marítimos
+            nacionais, garantindo a soberania das águas jurisdicionais,
+            a segurança da navegação e o livre fluxo do comércio pelos mares.
+        </p>
+        <p>
+            Presente nos oceanos, na costa e nas vias navegáveis interiores,
+            a Força Naval desenvolve operações de patrulhamento, defesa,
+            pesquisa científica, salvamento, apoio às comunidades e assistência
+            humanitária em situações de emergência.
+        </p>
+        <p>
+            Através de uma frota diversa e preparada, a Marinha realiza missões
+            permanentes de vigilância, cooperação internacional e proteção ao
+            meio ambiente, contribuindo para o desenvolvimento sustentável e
+            para a segurança do Brasil.
+        </p>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="catalogo" id="navios">
+
+        <h2>Embarcações em destaque</h2>
+        <p class="subtitulo">Conheça alguns dos meios navais brasileiros.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="imagens/Atlântico (A140).jpg" alt="Navio Atlântico">
+                <div class="card-info">
+                    <h3>Atlântico (A140)</h3>
+                    <p>Navio multipropósito utilizado em operações navais e atividades de apoio.</p>
+                    <span>Navio multipropósito</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Defensora (F41).jpg" alt="Fragata Defensora">
+                <div class="card-info">
+                    <h3>Defensora (F41)</h3>
+                    <p>Fragata empregada em missões de escolta e defesa marítima.</p>
+                    <span>Fragata</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Riachuelo (S40).jpg" alt="Submarino Riachuelo">
+                <div class="card-info">
+                    <h3>Riachuelo (S40)</h3>
+                    <p>Submarino pertencente à classe Riachuelo.</p>
+                    <span>Submarino</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Amazonas (P120).jpg" alt="Navio Amazonas">
+                <div class="card-info">
+                    <h3>Amazonas (P120)</h3>
+                    <p>Navio utilizado em atividades de patrulhamento marítimo.</p>
+                    <span>Navio-patrulha</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Vital de Oliveira (H39).jpg" alt="Navio Vital de Oliveira">
+                <div class="card-info">
+                    <h3>Vital de Oliveira (H39)</h3>
+                    <p>Navio empregado em pesquisas científicas no ambiente marinho.</p>
+                    <span>Navio de pesquisa</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Brasil (U27).jpg" alt="Navio-escola Brasil">
+                <div class="card-info">
+                    <h3>Brasil (U27)</h3>
+                    <p>Navio utilizado na formação e treinamento de oficiais.</p>
+                    <span>Navio-escola</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Niterói (F40).jpg" alt="Navio Niterói">
+                <div class="card-info">
+                    <h3>Niterói (F40)</h3>
+                    <p>Fragata preparada para escolta, patrulha e operações de defesa naval.</p>
+                    <span>Fragata</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Independência (F44).jpg" alt="Fragata Independência">
+                <div class="card-info">
+                    <h3>Independência (F44)</h3>
+                    <p>Embarcação voltada à escolta de comboios e proteção de áreas marítimas.</p>
+                    <span>Fragata</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Humaitá (S41).jpg" alt="Submarino Humaitá">
+                <div class="card-info">
+                    <h3>Humaitá (S41)</h3>
+                    <p>Submarino convencional equipado para vigilância e operações submersas.</p>
+                    <span>Submarino</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Apa (P121).jpg" alt="Navio Apa">
+                <div class="card-info">
+                    <h3>Apa (P121)</h3>
+                    <p>Navio-patrulha utilizado na fiscalização e segurança da navegação.</p>
+                    <span>Navio-patrulha</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Almirante Graça Aranha (H34).jpg" alt="Navio Almirante Graça Aranha">
+                <div class="card-info">
+                    <h3>Almirante Graça Aranha (H34)</h3>
+                    <p>Embarcação empregada em levantamentos hidrográficos e estudos oceânicos.</p>
+                    <span>Navio hidrográfico</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Guanabara (U14).jpg" alt="Navio-escola Guanabara">
+                <div class="card-info">
+                    <h3>Guanabara (U14)</h3>
+                    <p>Meio naval destinado ao apoio à formação de militares da Marinha.</p>
+                    <span>Navio-escola</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Doca de Desembarque Ceará (G30).jpg" alt="Navio Doca Ceará">
+                <div class="card-info">
+                    <h3>Doca de Desembarque Ceará (G30)</h3>
+                    <p>Embarcação de apoio empregada no transporte de tropas e cargas.</p>
+                    <span>Navio de desembarque</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Barroso (V34).jpg" alt="Corveta Barroso">
+                <div class="card-info">
+                    <h3>Barroso (V34)</h3>
+                    <p>Corveta utilizada em patrulhamento e defesa das águas jurisdicionais.</p>
+                    <span>Corveta</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Tonelero (S42).avif" alt="Submarino Tonelero">
+                <div class="card-info">
+                    <h3>Tonelero (S42)</h3>
+                    <p>Submarino de ataque da classe Riachuelo destinado à proteção marítima.</p>
+                    <span>Submarino</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Amazonas (P120).jpg" alt="Navio-patrulha Macaé">
+                <div class="card-info">
+                    <h3>Macaé (P70)</h3>
+                    <p>Navio-patrulha empregado em missões de segurança e fiscalização marítima.</p>
+                    <span>Navio-patrulha</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Ouro Branco (G10).jpg" alt="Navio Ouro Branco">
+                <div class="card-info">
+                    <h3>Ouro Branco (G10)</h3>
+                    <p>Navio auxiliar para transporte de suprimentos e apoio logístico à esquadra.</p>
+                    <span>Navio auxiliar</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Almirante Saldanha (H22).jpg" alt="Navio-escola Almirante Saldanha">
+                <div class="card-info">
+                    <h3>Almirante Saldanha (H22)</h3>
+                    <p>Embarcação histórica voltada à instrução e à divulgação das atividades navais.</p>
+                    <span>Navio-escola</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Tenente Maximiano (H41).jpg" alt="Navio Costeiro">
+                <div class="card-info">
+                    <h3>Tenente Maximiano (H41)</h3>
+                    <p>Navio de apoio empregado em pesquisas e apoio às operações na costa brasileira.</p>
+                    <span>Navio de apoio</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Liberal (F43).jpg" alt="Fragata Liberal">
+                <div class="card-info">
+                    <h3>Liberal (F43)</h3>
+                    <p>Fragata integrante da esquadra para missões de escolta e defesa marítima.</p>
+                    <span>Fragata</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Almirante Karam (S43).jpg" alt="Submarino Almirante Karam">
+                <div class="card-info">
+                    <h3>Almirante Karam (S43)</h3>
+                    <p>Submarino dedicado à vigilância e ao controle das áreas marítimas brasileiras.</p>
+                    <span>Submarino</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Bocaina (P62).jpg" alt="Navio-patrulha Bocaina">
+                <div class="card-info">
+                    <h3>Bocaina (P62)</h3>
+                    <p>Embarcação de patrulha destinada às missões de presença e segurança marítima.</p>
+                    <span>Navio-patrulha</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Garnier Sampaio (H37).jpg" alt="Navio Garnier Sampaio">
+                <div class="card-info">
+                    <h3>Garnier Sampaio (H37)</h3>
+                    <p>Navio hidroceanográfico utilizado em levantamentos e pesquisas no mar.</p>
+                    <span>Navio hidrográfico</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Almirante Barroso (U20).jpg" alt="Navio-escola Almirante Barroso">
+                <div class="card-info">
+                    <h3>Almirante Barroso (U20)</h3>
+                    <p>Navio auxiliar associado à preparação e ao treinamento profissional naval.</p>
+                    <span>Navio-escola</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Almirante Gastão Motta (H29).jpg" alt="Navio Almirante Gastão Motta">
+                <div class="card-info">
+                    <h3>Almirante Gastão Motta (H29)</h3>
+                    <p>Navio empregado em levantamentos hidrográficos e apoio à navegação segura.</p>
+                    <span>Navio hidrográfico</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Inhaúma (V16).jpg" alt="Corveta Inhaúma">
+                <div class="card-info">
+                    <h3>Inhaúma (V16)</h3>
+                    <p>Corveta utilizada em escolta, patrulha e defesa das costas brasileiras.</p>
+                    <span>Corveta</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Tupi (S30).jpeg" alt="Submarino Tupi">
+                <div class="card-info">
+                    <h3>Tupi (S30)</h3>
+                    <p>Submarino da antiga classe Tupi empregado em operações de vigilância naval.</p>
+                    <span>Submarino</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Bracuí (P72).jpg" alt="Navio-patrulha Bracuí">
+                <div class="card-info">
+                    <h3>Bracuí (P72)</h3>
+                    <p>Embarcação de patrulha voltada à vigilância de portos e águas costeiras.</p>
+                    <span>Navio-patrulha</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Cruzador do Sul (H38).jpg" alt="Navio Cruzeiro do Sul">
+                <div class="card-info">
+                    <h3>Cruzador do Sul (H38)</h3>
+                    <p>Navio usado em pesquisas oceanográficas e missões científicas no litoral.</p>
+                    <span>Navio oceanográfico</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagens/Marajó (G27).jpg" alt="Navio-transporte Marajó">
+                <div class="card-info">
+                    <h3>Marajó (G27)</h3>
+                    <p>Navio empregado no transporte de militares, suprimentos e equipamentos.</p>
+                    <span>Navio de apoio logístico</span>
+                </div>
+            </div>
+
+        </div>
+
+        
+
+    </section>
+
+    <!-- SOBRE -->
+    <section class="sobre" id="sobre">
+        <h2>Sobre o projeto</h2>
+
+        <p>
+            Plataforma independente dedicada à divulgação da história, 
+            tecnologia e meios navais da Marinha do Brasil, reunindo fichas
+             técnicas e curiosidades sobre a nossa esquadra para entusiastas
+              e estudantes. Este site tem caráter exclusivamente
+             informativo e educacional, não possuindo vínculo oficial com a Marinha do Brasil.
+        </p>
+
+    </section>
+
+    <footer>
+        <p>⚓ Portal da Marinha Brasileira | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
